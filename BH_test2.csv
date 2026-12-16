@@ -1,0 +1,6 @@
+scaffold smiles,BB smiles,Ligand,Additive,Base,expected_product,seen_pair,seen_recipe,predicted_pct
+Clc1ccccn1,Cc1ccc(N)cc1,CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P([C@@]3(C[C@@H]4C5)C[C@H](C4)C[C@H]5C3)[C@]6(C7)C[C@@H](C[C@@H]7C8)C[C@@H]8C6)C(OC)=CC=C2OC,CC1=CC(C)=NO1,CN(C)P(N(C)C)(N(C)C)=NP(N(C)C)(N(C)C)=NCC,Cc1ccc(Nc2ccccn2)cc1,True,True,70.41045785000004
+Brc1ccccn1,Cc1ccc(N)cc1,CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P([C@@]3(C[C@@H]4C5)C[C@H](C4)C[C@H]5C3)[C@]6(C7)C[C@@H](C[C@@H]7C8)C[C@@H]8C6)C(OC)=CC=C2OC,O=C(OC)C1=CC=NO1,CN(C)P(N(C)C)(N(C)C)=NP(N(C)C)(N(C)C)=NCC,Cc1ccc(Nc2ccccn2)cc1,True,True,11.064457240000015
+CCc1ccc(I)cc1,Cc1ccc(N)cc1,CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P(C3CCCCC3)C4CCCCC4)C=CC=C2,O=C(OC)C1=CC=NO1,CN(C)P(N(C)C)(N(C)C)=NP(N(C)C)(N(C)C)=NCC,CCc1ccc(Nc2ccc(C)cc2)cc1,True,True,10.223549649999997
+FC(F)(F)c1ccc(Cl)cc1,Cc1ccc(N)cc1,CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P(C(C)(C)C)C(C)(C)C)C(OC)=CC=C2OC,CCOC(C1=CON=C1)=O,CN1CCCN2C1=NCCC2,Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1,True,True,20.083382900000007
+COc1ccc(Cl)cc1,Cc1ccc(N)cc1,CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P([C@@]3(C[C@@H]4C5)C[C@H](C4)C[C@H]5C3)[C@]6(C7)C[C@@H](C[C@@H]7C8)C[C@@H]8C6)C(OC)=CC=C2OC,CC1=CC(C)=NO1,CN1CCCN2C1=NCCC2,COc1ccc(Nc2ccc(C)cc2)cc1,True,True,0.49266271100000064
