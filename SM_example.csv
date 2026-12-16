@@ -1,0 +1,6 @@
+scaffold smiles,BB smiles,Ligand,Base,Solvent
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,P(tBu)3,NaOH,MeCN
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,P(Ph)3,NaOH,MeCN
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,AmPhos,NaOH,MeCN
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,P(Cy)3,NaOH,MeCN
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,P(o-Tol)3,NaOH,MeCN

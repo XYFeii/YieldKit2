@@ -1,0 +1,13 @@
+{
+  "6-chloroquinoline": "C1=C(Cl)C=CC2=NC=CC=C12",
+  "6-Bromoquinoline": "C1=C(Br)C=CC2=NC=CC=C12",
+  "6-triflatequinoline": "C1=C(OS(=O)(=O)C(F)(F)F)C=CC2=NC=CC=C12",
+  "6-Iodoquinoline": "C1=C(I)C=CC2=NC=CC=C12",
+  "6-quinoline-boronic acid hydrochloride": "C1=C(B(O)O)C=CC2=NC=CC=C12.Cl",
+  "Potassium quinoline-6-trifluoroborate": "[B-](C1=CC2=C(C=C1)N=CC=C2)(F)(F)F.[K+]",
+  "6-Quinolineboronic acid pinacol ester": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=C(C=C2)N=CC=C3",
+  "2a, Boronic Acid": "CC1=CC=C2C(C=NN2C3OCCCC3)=C1B(O)O",
+  "2b, Boronic Ester": "CC1=CC=C2C(C=NN2C3OCCCC3)=C1B4OC(C)(C)C(C)(C)O4",
+  "2c, Trifluoroborate": "CC1=CC=C2C(C=NN2C3OCCCC3)=C1[B-](F)(F)F.[K+]",
+  "2d, Bromide": "CC1=CC=C2C(C=NN2C3OCCCC3)=C1Br"
+}
