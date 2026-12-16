@@ -1,0 +1,6 @@
+scaffold smiles,BB smiles,Ligand,Base,Solvent,seen_pair,seen_recipe,prediction_pct
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,P(tBu)3,NaOH,MeCN,True,True,4.8280824031682945
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,P(Ph)3,NaOH,MeCN,True,True,4.374815278948575
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,AmPhos,NaOH,MeCN,True,True,2.486464217310596
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,P(Cy)3,NaOH,MeCN,True,True,5.384067234634056
+Clc1ccc2ncccc2c1,Cc1ccc2c(cnn2C2CCCCO2)c1B(O)O,P(o-Tol)3,NaOH,MeCN,True,True,2.4195331930829083
